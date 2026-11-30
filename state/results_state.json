@@ -441,6 +441,13 @@
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/qualifying",
       "updated_at": "2026-11-28T22:14:30.036568+00:00"
     },
+    "2026:1301:qatar:race": {
+      "event_summary": "🏁 FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026 - Race",
+      "output": "generated/2026/Qatar/qatar-race.md",
+      "sha256": "4ed81d0fbcaf04fc285e469bdc76406c659a829474f95adc26a02c8c8e19acf1",
+      "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
+      "updated_at": "2026-11-30T00:21:00.302551+00:00"
+    },
     "2026:1308:bahrain:practice-1": {
       "event_summary": "🏎 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX IN MALAYSIA 2026 - Practice 1",
       "output": "generated/2026/Bahrain/bahrain-practice-1.md",
