@@ -448,6 +448,20 @@
       "source_url": "https://www.formula1.com/en/results/2026/races/1301/qatar/race-result",
       "updated_at": "2026-11-30T00:21:00.302551+00:00"
     },
+    "2026:1302:abu-dhabi:practice-1": {
+      "event_summary": "🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Practice 1",
+      "output": "generated/2026/Abu-Dhabi/abu-dhabi-practice-1.md",
+      "sha256": "c14d44c53934d6e95d1133ed8c20508a016d89a8a0f4c8856e2fb3f548c18a5a",
+      "source_url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/1",
+      "updated_at": "2026-12-04T19:27:54.274410+00:00"
+    },
+    "2026:1302:abu-dhabi:practice-2": {
+      "event_summary": "🏎 FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Practice 2",
+      "output": "generated/2026/Abu-Dhabi/abu-dhabi-practice-2.md",
+      "sha256": "27e8bc87033f3f34fd234f3ff95577a21b03b9fc1cc268d665aea7af3ebe1f26",
+      "source_url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/2",
+      "updated_at": "2026-12-04T19:27:54.274410+00:00"
+    },
     "2026:1308:bahrain:practice-1": {
       "event_summary": "🏎 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX IN MALAYSIA 2026 - Practice 1",
       "output": "generated/2026/Bahrain/bahrain-practice-1.md",
