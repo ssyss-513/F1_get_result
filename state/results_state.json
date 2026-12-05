@@ -469,6 +469,13 @@
       "source_url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/practice/3",
       "updated_at": "2026-12-05T13:25:56.400625+00:00"
     },
+    "2026:1302:abu-dhabi:qualifying": {
+      "event_summary": "⏱️ FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026 - Qualifying",
+      "output": "generated/2026/Abu-Dhabi/abu-dhabi-qualifying.md",
+      "sha256": "8323c4e822b0fd1708949577c0c790603add87b464fbaa7c96dbbbedbd81ef01",
+      "source_url": "https://www.formula1.com/en/results/2026/races/1302/abu-dhabi/qualifying",
+      "updated_at": "2026-12-05T19:30:07.727553+00:00"
+    },
     "2026:1308:bahrain:practice-1": {
       "event_summary": "🏎 FORMULA 1 GULF AIR BAHRAIN GRAND PRIX IN MALAYSIA 2026 - Practice 1",
       "output": "generated/2026/Bahrain/bahrain-practice-1.md",
